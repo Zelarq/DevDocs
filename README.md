@@ -1,6 +1,6 @@
 # DevDocs
 
-**Local-First, Zero-Cost Advanced RAG & Developer Intelligence Platform**
+**Local-First, Advanced RAG & Developer Intelligence Platform**
 
 DevDocs is a modular, evidence-grounded Retrieval-Augmented Generation (RAG) platform built to help software developers search technical documentation, explore public GitHub repositories, and troubleshoot programming errors—running **100% locally** using Ollama, Qdrant, BM25, FastAPI, and Streamlit without paid APIs.
 
