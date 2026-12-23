@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+ENV/
+env/
+
+# Environment & Secrets
+.env
+*.pem
+*.key
+
+# Local Data & Vector Store
+data/qdrant/
+data/documents/
+data/bm25_corpus.json
+*.db
+*.sqlite
+*.sqlite3
+
+# Testing & Logs
+.pytest_cache/
+.coverage
+htmlcov/
+*.log
+
+# IDE
+.idea/
+*.swp
+*.swo

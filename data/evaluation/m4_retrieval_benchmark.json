@@ -1,0 +1,78 @@
+{
+  "corpus": [
+    {
+      "chunk_id": "bench_qdrant_query_points",
+      "text": "In qdrant-client >= 1.10, use client.query_points(collection_name=..., query=vector, limit=5) instead of the deprecated client.search() method.",
+      "metadata": {"framework": "qdrant", "framework_version": "1.13"}
+    },
+    {
+      "chunk_id": "bench_qdrant_local_path",
+      "text": "QdrantClient(path='./data/qdrant') enables local persistent vector storage on disk without running a separate Qdrant server or Docker container.",
+      "metadata": {"framework": "qdrant", "framework_version": "1.13"}
+    },
+    {
+      "chunk_id": "bench_fastapi_apirouter",
+      "text": "FastAPI APIRouter lets you split path operations into modular files and mount them on the main FastAPI app via app.include_router(router, prefix='/api').",
+      "metadata": {"framework": "fastapi", "framework_version": "0.115"}
+    },
+    {
+      "chunk_id": "bench_fastapi_depends",
+      "text": "FastAPI dependency injection uses Depends() to declare shared request dependencies such as database sessions or authentication checks.",
+      "metadata": {"framework": "fastapi", "framework_version": "0.115"}
+    },
+    {
+      "chunk_id": "bench_pydantic_settings",
+      "text": "BaseSettings in pydantic-settings loads configuration fields from environment variables and .env files automatically using SettingsConfigDict(env_file='.env').",
+      "metadata": {"framework": "pydantic", "framework_version": "2.10"}
+    },
+    {
+      "chunk_id": "bench_ollama_embed",
+      "text": "Ollama's client.embed(model='nomic-embed-text', input=batch) returns 768-dimensional dense vectors for semantic similarity search.",
+      "metadata": {"framework": "ollama", "framework_version": "0.6"}
+    },
+    {
+      "chunk_id": "bench_rrf_formula",
+      "text": "Reciprocal Rank Fusion (RRF) combines rankings from dense vector search and sparse BM25 search using score(d) = sum(1 / (k + rank_i(d))) with k=60.",
+      "metadata": {"framework": "devdocs", "framework_version": "1.0"}
+    },
+    {
+      "chunk_id": "bench_httpx_mock",
+      "text": "httpx.MockTransport allows deterministic unit testing of HTTP clients without making live network calls.",
+      "metadata": {"framework": "httpx", "framework_version": "0.29"}
+    }
+  ],
+  "queries": [
+    {
+      "query": "query_points deprecated search qdrant-client",
+      "relevant_ids": ["bench_qdrant_query_points"]
+    },
+    {
+      "query": "How do I run Qdrant locally on disk without Docker?",
+      "relevant_ids": ["bench_qdrant_local_path"]
+    },
+    {
+      "query": "include_router APIRouter modular FastAPI endpoints",
+      "relevant_ids": ["bench_fastapi_apirouter"]
+    },
+    {
+      "query": "How does FastAPI inject database sessions with Depends?",
+      "relevant_ids": ["bench_fastapi_depends"]
+    },
+    {
+      "query": "SettingsConfigDict BaseSettings load .env file",
+      "relevant_ids": ["bench_pydantic_settings"]
+    },
+    {
+      "query": "What embedding dimension does nomic-embed-text return in Ollama?",
+      "relevant_ids": ["bench_ollama_embed"]
+    },
+    {
+      "query": "Reciprocal Rank Fusion formula k=60 dense and BM25",
+      "relevant_ids": ["bench_rrf_formula"]
+    },
+    {
+      "query": "httpx.MockTransport unit testing HTTP requests",
+      "relevant_ids": ["bench_httpx_mock"]
+    }
+  ]
+}
